@@ -54,7 +54,7 @@ public class DropDownTest extends BaseTest {
 
 		ddTitleObj.clickDropDown();
 
-		ddTitleObj.selectDropDownOptionsByValue(3);
+		ddTitleObj.selectDropDownOptionsByValue(2);
 		
 		//Assert.assertEquals(false, null);
 

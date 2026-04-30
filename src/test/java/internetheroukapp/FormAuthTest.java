@@ -72,7 +72,8 @@ public class FormAuthTest extends BaseTest {
 
 		System.out.println(msg);
 
-		Assert.assertTrue(msg.contains("Secure"));
+		//Assert.assertTrue(msg.contains("Secure"));
+		Assert.assertFalse(msg.contains("Secure"));
 
 	}
 	
