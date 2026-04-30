@@ -1,10 +1,8 @@
 package internetheroukapp;
 
-import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import pageclasses.DropDownTitlePage;
-
 import pageclasses.WelcomeToTheHeroukAppPage;
 
 public class DropDownTest extends BaseTest {

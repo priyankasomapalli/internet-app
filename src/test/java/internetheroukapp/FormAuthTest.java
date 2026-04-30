@@ -6,9 +6,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import pageclasses.LoginFunctionalityPage;
-
 import pageclasses.SecureAreaPage;
-
 import pageclasses.WelcomeToTheHeroukAppPage;
 
 public class FormAuthTest extends BaseTest {
